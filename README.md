@@ -432,55 +432,21 @@ These improvements could provide a more detailed understanding of business perfo
 
 ## 12. Project Files and Resources
 
-The following files form part of the Cosmetics Business X portfolio project.
-
 ### 12.1 Excel Workbook
 
-**Cosmetics-Business-X-Sales-Analysis Final.xlsx**
+The Excel workbook contains the datasets used for the sales analysis, including sales, product, customer and campaign information.
 
-The Excel workbook contains the structured datasets used for the project.
+[Download the Excel Workbook](./Cosmetics-Business-X-Sales-Analysis%20Final.xlsx)
 
-It includes five worksheets:
-
-- Sales_Data.
-- Product_Data.
-- Customer_Data.
-- Campaign_Data.
-- Summary.
-
-The workbook provides the underlying spreadsheet information used to support the business analysis.
-
-**How to access the Excel workbook:**
-
-1. Download the `.xlsx` file from the GitHub repository.
-2. Open Microsoft Excel.
-3. Select File → Open.
-4. Locate and open the downloaded workbook.
-
-**Purpose:** Provides access to the underlying business datasets and supporting summaries used throughout the project.
+**File:** `Cosmetics-Business-X-Sales-Analysis Final.xlsx`
 
 ### 12.2 Power BI Report
 
-**Cosmetics Company Example BI.pbix**
+The Power BI report contains five interactive dashboard pages covering sales performance, campaign performance, customer data, product performance and the overall business summary.
 
-The Power BI report contains five dashboard pages:
+[Download the Power BI Report](./Cosmetics%20Company%20Example%20BI.pbix)
 
-1. Sales Performance Dashboard.
-2. Campaign Performance.
-3. Customer Data.
-4. Product Performance.
-5. Summary.
-
-The report provides interactive visualisations and measures for exploring business performance.
-
-**How to access the Power BI report:**
-
-1. Download the `.pbix` file from the GitHub repository.
-2. Open Microsoft Power BI Desktop.
-3. Select File → Open.
-4. Locate and open the downloaded Power BI report.
-
-**Note:** GitHub does not display Power BI report contents directly in the browser. The `.pbix` file must be downloaded and opened using Microsoft Power BI Desktop.
+**File:** `Cosmetics Company Example BI.pbix`
 
 ## 13. Software and Tools Used
 
